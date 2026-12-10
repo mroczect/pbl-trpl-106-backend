@@ -7,6 +7,7 @@ pub mod info;
 
 use crate::app::AppState;
 use crate::app::auth::routes as auth_routes;
+use crate::app::company::routes as company_routes;
 use crate::app::config::Mode;
 use axum::Router;
 use axum::extract::DefaultBodyLimit;
@@ -31,7 +32,8 @@ pub fn build(state: AppState) -> Router {
         .merge(info::routes())
         .merge(error_demo::routes())
         .nest("/auth", auth_routes::routes())
-        .nest("/admin", admin::routes());
+        .nest("/admin", admin::routes())
+        .nest("/company", company_routes::routes());
 
     let mut app = Router::new()
         .nest(&prefix, api)

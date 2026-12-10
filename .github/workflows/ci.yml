@@ -22,7 +22,7 @@ env:
   RUST_BACKTRACE: full
   RUST_LOG: "debug,pbl_trpl_106_backend=trace,tower_http=trace,sqlx=info"
   SQLX_OFFLINE: "false"
-  JWT_SECRET: "ci_dummy_jwt_secret_at_least_32_chars_long_123"
+  JWT_SECRET: "d99cd8f7c74ee23b897b449c5bbebc2d0eda51e5f6a3130443317ed1fa56152f"
   DATABASE_URL: "mysql://root:root@127.0.0.1:3306/pbl_trpl_106"
   APP_VERSION: "1.0.0"
 
