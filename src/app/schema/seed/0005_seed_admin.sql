@@ -8,7 +8,7 @@ INSERT IGNORE INTO `users` (
     `updated_at`
 ) VALUES (
     'admin@galonku.com',
-    '$argon2id$v=19$m=19456,t=2,p=1$1ZMmPmCX8X440rZh850Now$atDlctqhrAWNXYsUr332+7+v2Hc+7zG/wgdTPsHwe4E',
+    '$argon2id$v=19$m=19456,t=2,p=1$NRJnBQhGWwSDSahcZfh4eg$QX40fVVNErY3r6SrHwo89Y5NRET7lm2y5XTSKIP97Gk',
     'Super Admin',
     'admin',
     'active',
